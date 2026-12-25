@@ -1,0 +1,16 @@
+﻿.venv/
+data/
+runs/
+weights/
+__pycache__/
+*.pyc
+*.pt
+*.onnx
+*.engine
+*.mp4
+*.avi
+*.jpg
+*.png
+.vscode/
+tempCodeRunnerFile.py
+*.docx
